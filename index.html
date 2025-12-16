@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Hallo JS</title>
+  </head>
+  <body>
+    <h1>Hallo Roberto</h1>
+    <button onclick="zegHallo()">Zeg hallo</button>
+    <button onclick="toonTijd()">Toon tijd</button>
+
+    <script>
+      function zegHallo() {
+        alert("Ciao Roberto, dit is mijn eerste script!");
+      }
+
+      function toonTijd() {
+        const nu = new Date();
+        alert("Het is nu: " + nu.toLocaleTimeString());
+      }
+    </script>
+  </body>
+</html>
