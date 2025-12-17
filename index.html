@@ -6,8 +6,10 @@
   </head>
   <body>
     <h1>Hallo Roberto</h1>
+
     <button onclick="zegHallo()">Zeg hallo</button>
     <button onclick="toonTijd()">Toon tijd</button>
+    <button onclick="veranderKleur()">Tricolore</button>
 
     <script>
       function zegHallo() {
@@ -18,6 +20,15 @@
         const nu = new Date();
         alert("Het is nu: " + nu.toLocaleTimeString());
       }
+
+      // Italiaanse tricolore: groen, wit, rood
+      const kleuren = ["#008C45", "#F4F5F0", "#CD212A"];
+      let huidigeIndex = 0;
+
+        function veranderKleur() {
+    document.body.style.backgroundImage =
+      "linear-gradient(to right, #008C45 0%, #008C45 33%, #F4F5F0 33%, #F4F5F0 66%, #CD212A 66%, #CD212A 100%)";
+  }
     </script>
   </body>
 </html>
