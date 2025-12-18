@@ -106,3 +106,25 @@ body {
     outline: 3px solid #facc15;   /* gele rand */
     outline-offset: -3px;
 }
+/* Geef de vakjes een basisgrootte en kleur */
+.square {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* De lichte vakjes (bijv. crème/wit) */
+.square.light {
+    background-color: #eeeed2;
+}
+
+/* De donkere vakjes (bijv. klassiek groen of bruin) */
+.square.dark {
+    background-color: #769656;
+}
+
+/* Zorg dat de stukken (afbeeldingen) mooi passen */
+.square img {
+    width: 90%;
+    height: 90%;
+}
