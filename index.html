@@ -1,34 +1,37 @@
-<!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <title>Hallo JS</title>
-  </head>
-  <body>
-    <h1>Hallo Roberto</h1>
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basis Schaakbord</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <body>
+    <div class="bord-wrapper">
+        <div class="files-top">
+            <span>a</span><span>b</span><span>c</span><span>d</span>
+            <span>e</span><span>f</span><span>g</span><span>h</span>
+        </div>
 
-    <button onclick="zegHallo()">Zeg hallo</button>
-    <button onclick="toonTijd()">Toon tijd</button>
-    <button onclick="veranderKleur()">Tricolore</button>
+        <div class="ranks-left">
+            <span>8</span><span>7</span><span>6</span><span>5</span>
+            <span>4</span><span>3</span><span>2</span><span>1</span>
+        </div>
 
-    <script>
-      function zegHallo() {
-        alert("Ciao Roberto, dit is mijn eerste script!");
-      }
+        <div id="schaakbord"></div>
 
-      function toonTijd() {
-        const nu = new Date();
-        alert("Het is nu: " + nu.toLocaleTimeString());
-      }
+        <div class="ranks-right">
+            <span>8</span><span>7</span><span>6</span><span>5</span>
+            <span>4</span><span>3</span><span>2</span><span>1</span>
+        </div>
 
-      // Italiaanse tricolore: groen, wit, rood
-      const kleuren = ["#008C45", "#F4F5F0", "#CD212A"];
-      let huidigeIndex = 0;
-
-        function veranderKleur() {
-    document.body.style.backgroundImage =
-      "linear-gradient(to right, #008C45 0%, #008C45 33%, #F4F5F0 33%, #F4F5F0 66%, #CD212A 66%, #CD212A 100%)";
-  }
-    </script>
-  </body>
+       <div class="files-bottom">
+        <span>a</span><span>b</span><span>c</span><span>d</span>
+        <span>e</span><span>f</span><span>g</span><span>h</span>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
 </html>
+
